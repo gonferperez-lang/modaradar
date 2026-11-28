@@ -1,32 +1,31 @@
 {
  "version": "1.0.0",
- "generated": "2026-11-28T23:43:32+00:00",
+ "generated": "2026-11-28T23:53:08+00:00",
  "stores": [
   {
    "id": "zara",
    "name": "Zara",
-   "at": "2026-11-28T23:43:08+00:00",
+   "at": "2026-11-28T23:52:41+00:00",
    "status": "blocked",
-   "message": "En pausa hasta las 01:43: la tienda limita el acceso automático (bloqueo anti-bots). Se reintenta sola. Detalle: HTTP 403 en https://www.zara.com/es/es/category/2419737/products?ajax=true",
-   "seconds": 2.1,
-   "until": "2026-11-29T00:43:08+00:00"
+   "until": "2026-11-29T00:43:08+00:00",
+   "message": "En pausa hasta las 01:43: la tienda limita el acceso automático (bloqueo anti-bots). Se reintenta sola."
   },
   {
    "id": "brownie",
    "name": "Brownie",
-   "at": "2026-11-28T23:43:08+00:00",
+   "at": "2026-11-28T23:52:41+00:00",
    "status": "ok",
    "items": 214,
-   "seconds": 8.4,
+   "seconds": 8.5,
    "events": 0
   },
   {
    "id": "zadig",
    "name": "Zadig&Voltaire",
-   "at": "2026-11-28T23:43:08+00:00",
+   "at": "2026-11-28T23:52:41+00:00",
    "status": "ok",
    "items": 132,
-   "seconds": 12.4,
+   "seconds": 12.3,
    "events": 0
   },
   {
@@ -35,8 +34,8 @@
    "at": "2026-11-28T23:43:08+00:00",
    "status": "ok",
    "items": 1074,
-   "seconds": 12.1,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "companiafantastica",
@@ -44,8 +43,8 @@
    "at": "2026-11-28T23:43:08+00:00",
    "status": "ok",
    "items": 129,
-   "seconds": 12.2,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "laagam",
@@ -53,8 +52,8 @@
    "at": "2026-11-28T23:43:08+00:00",
    "status": "ok",
    "items": 197,
-   "seconds": 4.2,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "rouje",
@@ -62,8 +61,8 @@
    "at": "2026-11-28T23:43:10+00:00",
    "status": "ok",
    "items": 100,
-   "seconds": 8.1,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "pinko",
@@ -71,8 +70,8 @@
    "at": "2026-11-28T23:43:12+00:00",
    "status": "ok",
    "items": 0,
-   "seconds": 10.4,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "poloclub",
@@ -80,8 +79,8 @@
    "at": "2026-11-28T23:43:16+00:00",
    "status": "ok",
    "items": 579,
-   "seconds": 10.4,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "scuffers",
@@ -89,8 +88,8 @@
    "at": "2026-11-28T23:43:18+00:00",
    "status": "ok",
    "items": 232,
-   "seconds": 14.3,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "emestudios",
@@ -98,8 +97,8 @@
    "at": "2026-11-28T23:43:20+00:00",
    "status": "ok",
    "items": 164,
-   "seconds": 9.0,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "yuxus",
@@ -107,8 +106,8 @@
    "at": "2026-11-28T23:43:20+00:00",
    "status": "ok",
    "items": 20,
-   "seconds": 2.2,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "nike",
@@ -116,44 +115,44 @@
    "at": "2026-11-28T23:43:20+00:00",
    "status": "ok",
    "items": 89,
-   "seconds": 4.6,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "fiftyoutlet",
    "name": "Fifty Outlet",
-   "at": "2026-11-28T22:52:48+00:00",
+   "at": "2026-11-28T23:52:41+00:00",
    "status": "ok",
-   "items": 179,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "items": 180,
+   "seconds": 11.3,
+   "events": 2
   },
   {
    "id": "desigual",
    "name": "Desigual",
-   "at": "2026-11-28T22:52:49+00:00",
+   "at": "2026-11-28T23:52:41+00:00",
    "status": "ok",
    "items": 336,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "seconds": 16.3,
+   "events": 0
   },
   {
    "id": "cortefiel",
    "name": "Cortefiel",
-   "at": "2026-11-28T22:52:51+00:00",
+   "at": "2026-11-28T23:52:41+00:00",
    "status": "ok",
-   "items": 113,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "items": 112,
+   "seconds": 7.5,
+   "events": 0
   },
   {
    "id": "bimbaylola",
    "name": "Bimba y Lola",
-   "at": "2026-11-28T22:52:53+00:00",
+   "at": "2026-11-28T23:52:41+00:00",
    "status": "ok",
    "items": 141,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "seconds": 10.9,
+   "events": 0
   },
   {
    "id": "trucco",
@@ -161,8 +160,8 @@
    "at": "2026-11-28T23:43:22+00:00",
    "status": "ok",
    "items": 347,
-   "seconds": 4.2,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "noon",
@@ -170,40 +169,42 @@
    "at": "2026-11-28T23:43:22+00:00",
    "status": "ok",
    "items": 100,
-   "seconds": 4.3,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "misako",
    "name": "Misako",
-   "at": "2026-11-28T22:52:59+00:00",
+   "at": "2026-11-28T23:52:49+00:00",
    "status": "ok",
    "items": 863,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "seconds": 15.1,
+   "events": 0
   },
   {
    "id": "liujo",
    "name": "Liu Jo",
-   "at": "2026-11-28T22:52:59+00:00",
+   "at": "2026-11-28T23:52:50+00:00",
    "status": "ok",
    "items": 224,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "seconds": 18.1,
+   "events": 0
   },
   {
    "id": "superdry",
    "name": "Superdry",
-   "at": "2026-11-28T22:53:00+00:00",
+   "at": "2026-11-28T23:52:52+00:00",
    "status": "ok",
    "items": 48,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "seconds": 2.8,
+   "events": 0
   }
  ],
- "events_this_run": 0,
+ "events_this_run": 2,
  "notifications_sent": 0,
- "notify_errors": [],
+ "notify_errors": [
+  "No hay canal de avisos: crea el secret NTFY_TOPIC en GitHub (Settings → Secrets and variables → Actions → pestaña Secrets)."
+ ],
  "watchlist": [
   "cachemir",
   "cashmere",
@@ -240,6 +241,10 @@
   }
  ],
  "history": [
+  {
+   "at": "2026-11-28T23:53:08+00:00",
+   "by": "reloj"
+  },
   {
    "at": "2026-11-28T23:43:32+00:00",
    "by": "schedule"
@@ -331,10 +336,6 @@
   {
    "at": "2026-11-28T12:26:47+00:00",
    "by": "schedule"
-  },
-  {
-   "at": "2026-11-28T11:51:37+00:00",
-   "by": "reloj"
   }
  ]
 }
