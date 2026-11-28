@@ -123,22 +123,6 @@
    "thr": 40
   },
   {
-   "id": "poloclub",
-   "name": "Polo Club",
-   "url": "https://www.poloclub.com",
-   "platform": "shopify",
-   "note": "La mayor parte de su ropa de mujer está siempre rebajada (mucha entre un 40 y un 60 %), así que solo te avisa desde −60 %.",
-   "outlet_url": "https://www.poloclub.com/collections/mujer-outlet",
-   "items": 427,
-   "ropa": 415,
-   "avg": 46,
-   "max": 75,
-   "big": 199,
-   "alert": 117,
-   "week": 144,
-   "thr": 60
-  },
-  {
    "id": "laagam",
    "name": "Laagam",
    "url": "https://www.laagam.com",
@@ -152,6 +136,22 @@
    "alert": 117,
    "week": 73,
    "thr": 40
+  },
+  {
+   "id": "poloclub",
+   "name": "Polo Club",
+   "url": "https://www.poloclub.com",
+   "platform": "shopify",
+   "note": "La mayor parte de su ropa de mujer está siempre rebajada (mucha entre un 40 y un 60 %), así que solo te avisa desde −60 %.",
+   "outlet_url": "https://www.poloclub.com/collections/mujer-outlet",
+   "items": 426,
+   "ropa": 414,
+   "avg": 46,
+   "max": 75,
+   "big": 198,
+   "alert": 116,
+   "week": 143,
+   "thr": 60
   },
   {
    "id": "scuffers",
@@ -175,12 +175,12 @@
    "url": "https://truccoshop.com",
    "platform": "shopify",
    "outlet_url": "https://truccoshop.com/collections/rebajas",
-   "items": 346,
-   "ropa": 334,
+   "items": 345,
+   "ropa": 333,
    "avg": 31,
    "max": 50,
    "big": 1,
-   "alert": 100,
+   "alert": 99,
    "week": 75,
    "thr": 40
   },
@@ -270,13 +270,13 @@
    "url": "https://www.lolacasademunt.com",
    "platform": "shopify",
    "outlet_url": "https://www.lolacasademunt.com/es-es/collections/outlet",
-   "items": 985,
+   "items": 982,
    "ropa": 449,
    "avg": 31,
    "max": 54,
    "big": 27,
    "alert": 27,
-   "week": 760,
+   "week": 757,
    "thr": 40
   },
   {
