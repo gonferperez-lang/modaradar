@@ -16,16 +16,19 @@
    },
    "cfg": "3a6777e3d3",
    "seeded": true,
-   "seeded_at": "2026-11-02T20:34:35+00:00"
+   "seeded_at": "2026-11-02T20:34:35+00:00",
+   "fails": 1,
+   "retry_after": "2026-11-29T02:53:05+00:00",
+   "reason": "bloqueo anti-bots"
   },
   "brownie": {
-   "last_ok": "2026-11-29T01:51:58+00:00",
+   "last_ok": "2026-11-29T01:53:05+00:00",
    "cfg": "1a8a5a6fbc",
    "seeded": true,
    "seeded_at": "2026-11-02T20:34:35+00:00"
   },
   "zadig": {
-   "last_ok": "2026-11-29T01:51:58+00:00",
+   "last_ok": "2026-11-29T01:53:05+00:00",
    "cfg": "42e94aea3e",
    "seeded": true,
    "seeded_at": "2026-11-02T20:34:35+00:00"
