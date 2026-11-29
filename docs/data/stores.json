@@ -50,7 +50,7 @@
    "ropa": 49,
    "avg": 43,
    "max": 54,
-   "big": 14,
+   "big": 15,
    "alert": 69,
    "week": 10,
    "thr": 30
@@ -78,13 +78,13 @@
    "platform": "shopify",
    "note": "Sobre todo bolsos y complementos: no te avisa de ellos salvo que añadas «bolsos» o «accesorios» en categories.",
    "outlet_url": "https://www.misako.com/collections/outlet",
-   "items": 733,
-   "ropa": 4,
+   "items": 762,
+   "ropa": 7,
    "avg": 31,
    "max": 50,
-   "big": 263,
-   "alert": 263,
-   "week": 514,
+   "big": 268,
+   "alert": 268,
+   "week": 539,
    "thr": 40
   },
   {
