@@ -46,12 +46,12 @@
    "outlet_url": "https://www.zara.com/es/es/mujer-precios-especiales-l1314.html",
    "destacada": true,
    "short": "Zara",
-   "items": 69,
-   "ropa": 49,
+   "items": 73,
+   "ropa": 53,
    "avg": 43,
    "max": 54,
-   "big": 15,
-   "alert": 69,
+   "big": 18,
+   "alert": 73,
    "week": 10,
    "thr": 30
   },
@@ -206,13 +206,13 @@
    "url": "https://emestudios.com/es/es",
    "platform": "shopify",
    "outlet_url": "https://emestudios.com/es/es/sales-ss26",
-   "items": 140,
-   "ropa": 133,
+   "items": 139,
+   "ropa": 132,
    "avg": 40,
    "max": 50,
    "big": 70,
    "alert": 74,
-   "week": 118,
+   "week": 117,
    "thr": 40
   },
   {
@@ -308,7 +308,7 @@
    "max": 48,
    "big": 0,
    "alert": 1,
-   "week": 40,
+   "week": 38,
    "thr": 40
   },
   {
