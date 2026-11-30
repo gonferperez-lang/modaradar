@@ -28,13 +28,13 @@
    "outlet_url": "https://www.zara.com/es/es/mujer-precios-especiales-l1314.html",
    "destacada": true,
    "short": "Zara",
-   "items": 103,
-   "ropa": 79,
+   "items": 94,
+   "ropa": 72,
    "avg": 43,
    "max": 50,
-   "big": 24,
-   "alert": 103,
-   "week": 10,
+   "big": 17,
+   "alert": 94,
+   "week": 8,
    "thr": 30
   },
   {
@@ -68,7 +68,7 @@
    "max": 60,
    "big": 203,
    "alert": 305,
-   "week": 141,
+   "week": 140,
    "thr": 40
   },
   {
@@ -138,6 +138,22 @@
    "thr": 40
   },
   {
+   "id": "poloclub",
+   "name": "Polo Club",
+   "url": "https://www.poloclub.com",
+   "platform": "shopify",
+   "note": "La mayor parte de su ropa de mujer está siempre rebajada (mucha entre un 40 y un 60 %), así que solo te avisa desde −60 %.",
+   "outlet_url": "https://www.poloclub.com/collections/mujer-outlet",
+   "items": 389,
+   "ropa": 369,
+   "avg": 45,
+   "max": 75,
+   "big": 168,
+   "alert": 106,
+   "week": 160,
+   "thr": 60
+  },
+  {
    "id": "scuffers",
    "name": "Scuffers",
    "url": "https://www.scuffers.com",
@@ -167,22 +183,6 @@
    "alert": 98,
    "week": 73,
    "thr": 40
-  },
-  {
-   "id": "poloclub",
-   "name": "Polo Club",
-   "url": "https://www.poloclub.com",
-   "platform": "shopify",
-   "note": "La mayor parte de su ropa de mujer está siempre rebajada (mucha entre un 40 y un 60 %), así que solo te avisa desde −60 %.",
-   "outlet_url": "https://www.poloclub.com/collections/mujer-outlet",
-   "items": 374,
-   "ropa": 362,
-   "avg": 45,
-   "max": 75,
-   "big": 155,
-   "alert": 88,
-   "week": 113,
-   "thr": 60
   },
   {
    "id": "bimbaylola",
@@ -240,13 +240,13 @@
    "note": "Una de las marcas más buscadas en España. En cada revisión se leen sus ~70 rebajas de mujer más nuevas (ropa y zapatillas); no publica las tallas en el listado.",
    "outlet_url": "https://www.nike.com/es/w/mujer-ofertas-3yaepz5e1x6",
    "partial": true,
-   "items": 186,
+   "items": 188,
    "ropa": 138,
    "avg": 27,
    "max": 50,
    "big": 1,
    "alert": 40,
-   "week": 65,
+   "week": 67,
    "thr": 40
   },
   {
@@ -255,8 +255,8 @@
    "url": "https://www.lolacasademunt.com",
    "platform": "shopify",
    "outlet_url": "https://www.lolacasademunt.com/es-es/collections/outlet",
-   "items": 971,
-   "ropa": 443,
+   "items": 961,
+   "ropa": 440,
    "avg": 31,
    "max": 54,
    "big": 27,
