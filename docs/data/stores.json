@@ -28,13 +28,13 @@
    "outlet_url": "https://www.zara.com/es/es/mujer-precios-especiales-l1314.html",
    "destacada": true,
    "short": "Zara",
-   "items": 98,
-   "ropa": 76,
+   "items": 108,
+   "ropa": 84,
    "avg": 43,
    "max": 50,
-   "big": 17,
-   "alert": 98,
-   "week": 8,
+   "big": 22,
+   "alert": 108,
+   "week": 9,
    "thr": 30
   },
   {
@@ -62,13 +62,13 @@
    "platform": "sfcc",
    "outlet_url": "https://www.desigual.com/es_ES/outlet/",
    "partial": true,
-   "items": 404,
-   "ropa": 317,
+   "items": 406,
+   "ropa": 319,
    "avg": 46,
    "max": 60,
-   "big": 203,
-   "alert": 305,
-   "week": 140,
+   "big": 205,
+   "alert": 307,
+   "week": 142,
    "thr": 40
   },
   {
@@ -78,13 +78,13 @@
    "platform": "shopify",
    "note": "Sobre todo bolsos y complementos: no te avisa de ellos salvo que añadas «bolsos» o «accesorios» en categories.",
    "outlet_url": "https://www.misako.com/collections/outlet",
-   "items": 721,
+   "items": 714,
    "ropa": 4,
    "avg": 30,
    "max": 50,
-   "big": 251,
-   "alert": 251,
-   "week": 512,
+   "big": 245,
+   "alert": 245,
+   "week": 508,
    "thr": 40
   },
   {
@@ -95,13 +95,13 @@
    "country": "IT",
    "outlet_url": "https://www.liujo.com/es/mujer/outlet",
    "partial": true,
-   "items": 237,
-   "ropa": 237,
+   "items": 239,
+   "ropa": 239,
    "avg": 55,
    "max": 55,
-   "big": 237,
-   "alert": 237,
-   "week": 97,
+   "big": 239,
+   "alert": 239,
+   "week": 98,
    "thr": 40
   },
   {
@@ -128,13 +128,13 @@
    "url": "https://www.laagam.com",
    "platform": "shopify",
    "outlet_url": "https://www.laagam.com/es/collections/last-units",
-   "items": 189,
+   "items": 190,
    "ropa": 164,
    "avg": 41,
    "max": 50,
    "big": 117,
    "alert": 117,
-   "week": 72,
+   "week": 73,
    "thr": 40
   },
   {
@@ -181,7 +181,7 @@
    "max": 50,
    "big": 1,
    "alert": 98,
-   "week": 73,
+   "week": 0,
    "thr": 40
   },
   {
@@ -246,7 +246,7 @@
    "max": 50,
    "big": 1,
    "alert": 40,
-   "week": 67,
+   "week": 66,
    "thr": 40
   },
   {
