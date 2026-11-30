@@ -28,13 +28,13 @@
    "outlet_url": "https://www.zara.com/es/es/mujer-precios-especiales-l1314.html",
    "destacada": true,
    "short": "Zara",
-   "items": 66,
-   "ropa": 47,
+   "items": 74,
+   "ropa": 54,
    "avg": 43,
-   "max": 54,
-   "big": 12,
-   "alert": 66,
-   "week": 12,
+   "max": 56,
+   "big": 14,
+   "alert": 74,
+   "week": 11,
    "thr": 30
   },
   {
@@ -62,13 +62,13 @@
    "platform": "sfcc",
    "outlet_url": "https://www.desigual.com/es_ES/outlet/",
    "partial": true,
-   "items": 379,
-   "ropa": 295,
-   "avg": 45,
+   "items": 398,
+   "ropa": 311,
+   "avg": 46,
    "max": 60,
-   "big": 179,
-   "alert": 280,
-   "week": 218,
+   "big": 197,
+   "alert": 299,
+   "week": 227,
    "thr": 40
   },
   {
@@ -119,7 +119,7 @@
    "max": 88,
    "big": 182,
    "alert": 226,
-   "week": 139,
+   "week": 136,
    "thr": 40
   },
   {
