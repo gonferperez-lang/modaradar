@@ -144,13 +144,13 @@
    "platform": "shopify",
    "note": "La mayor parte de su ropa de mujer está siempre rebajada (mucha entre un 40 y un 60 %), así que solo te avisa desde −60 %.",
    "outlet_url": "https://www.poloclub.com/collections/mujer-outlet",
-   "items": 382,
-   "ropa": 362,
+   "items": 380,
+   "ropa": 361,
    "avg": 45,
    "max": 75,
-   "big": 162,
-   "alert": 104,
-   "week": 158,
+   "big": 160,
+   "alert": 103,
+   "week": 81,
    "thr": 60
   },
   {
