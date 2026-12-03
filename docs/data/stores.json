@@ -9,13 +9,13 @@
    "outlet_url": "https://www.zara.com/es/es/mujer-precios-especiales-l1314.html",
    "destacada": true,
    "short": "Zara",
-   "items": 93,
-   "ropa": 72,
+   "items": 84,
+   "ropa": 65,
    "avg": 43,
    "max": 54,
-   "big": 22,
-   "alert": 93,
-   "week": 0,
+   "big": 19,
+   "alert": 84,
+   "week": 1,
    "thr": 30
   },
   {
@@ -27,12 +27,12 @@
    "outlet_url": "https://www.browniespain.com/es-es/collections/see-all-sales",
    "destacada": true,
    "short": "Brownie",
-   "items": 110,
-   "ropa": 90,
+   "items": 111,
+   "ropa": 91,
    "avg": 36,
    "max": 60,
    "big": 10,
-   "alert": 77,
+   "alert": 78,
    "week": 5,
    "thr": 30
   },
@@ -86,7 +86,7 @@
    "max": 88,
    "big": 204,
    "alert": 234,
-   "week": 118,
+   "week": 117,
    "thr": 40
   },
   {
@@ -96,11 +96,11 @@
    "platform": "shopify",
    "note": "La mayor parte de su ropa de mujer está siempre rebajada (mucha entre un 40 y un 60 %), así que solo te avisa desde −60 %.",
    "outlet_url": "https://www.poloclub.com/collections/mujer-outlet",
-   "items": 401,
-   "ropa": 385,
+   "items": 397,
+   "ropa": 381,
    "avg": 46,
    "max": 75,
-   "big": 180,
+   "big": 176,
    "alert": 108,
    "week": 42,
    "thr": 60
@@ -165,7 +165,7 @@
    "max": 50,
    "big": 1,
    "alert": 30,
-   "week": 129,
+   "week": 120,
    "thr": 40
   },
   {
