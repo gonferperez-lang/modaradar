@@ -1,32 +1,32 @@
 {
  "version": "1.0.0",
- "generated": "2026-12-03T10:09:59+00:00",
+ "generated": "2026-12-03T11:10:18+00:00",
  "stores": [
   {
    "id": "zara",
    "name": "Zara",
-   "at": "2026-12-03T10:09:22+00:00",
+   "at": "2026-12-03T11:09:31+00:00",
    "status": "ok",
-   "items": 106,
+   "items": 98,
    "sections": [
     "Special Prices"
    ],
-   "seconds": 2.2,
-   "events": 5
+   "seconds": 4.3,
+   "events": 4
   },
   {
    "id": "brownie",
    "name": "Brownie",
-   "at": "2026-12-03T10:09:22+00:00",
+   "at": "2026-12-03T11:09:31+00:00",
    "status": "ok",
    "items": 111,
-   "seconds": 8.4,
-   "events": 2
+   "seconds": 8.5,
+   "events": 0
   },
   {
    "id": "zadig",
    "name": "Zadig&Voltaire",
-   "at": "2026-12-03T10:09:22+00:00",
+   "at": "2026-12-03T11:09:31+00:00",
    "status": "ok",
    "items": 0,
    "seconds": 12.3,
@@ -35,7 +35,7 @@
   {
    "id": "lolacasademunt",
    "name": "Lola Casademunt",
-   "at": "2026-12-03T10:09:22+00:00",
+   "at": "2026-12-03T11:09:31+00:00",
    "status": "ok",
    "items": 320,
    "seconds": 12.3,
@@ -44,16 +44,16 @@
   {
    "id": "companiafantastica",
    "name": "Compañía Fantástica",
-   "at": "2026-12-03T10:09:22+00:00",
+   "at": "2026-12-03T11:09:31+00:00",
    "status": "ok",
    "items": 169,
-   "seconds": 12.5,
+   "seconds": 12.4,
    "events": 0
   },
   {
    "id": "laagam",
    "name": "Laagam",
-   "at": "2026-12-03T10:09:22+00:00",
+   "at": "2026-12-03T11:09:31+00:00",
    "status": "ok",
    "items": 123,
    "seconds": 4.2,
@@ -62,34 +62,34 @@
   {
    "id": "rouje",
    "name": "Rouje",
-   "at": "2026-12-03T10:09:24+00:00",
+   "at": "2026-12-03T11:09:36+00:00",
    "status": "ok",
    "items": 0,
-   "seconds": 6.5,
+   "seconds": 6.6,
    "events": 0
   },
   {
    "id": "pinko",
    "name": "Pinko",
-   "at": "2026-12-03T10:09:26+00:00",
+   "at": "2026-12-03T11:09:36+00:00",
    "status": "ok",
    "items": 0,
-   "seconds": 10.6,
+   "seconds": 10.7,
    "events": 0
   },
   {
    "id": "poloclub",
    "name": "Polo Club",
-   "at": "2026-12-03T10:09:30+00:00",
+   "at": "2026-12-03T11:09:40+00:00",
    "status": "ok",
-   "items": 579,
+   "items": 580,
    "seconds": 10.5,
    "events": 1
   },
   {
    "id": "scuffers",
    "name": "Scuffers",
-   "at": "2026-12-03T10:09:31+00:00",
+   "at": "2026-12-03T11:09:42+00:00",
    "status": "ok",
    "items": 0,
    "seconds": 14.3,
@@ -98,113 +98,113 @@
   {
    "id": "emestudios",
    "name": "Eme Studios",
-   "at": "2026-12-03T10:09:34+00:00",
+   "at": "2026-12-03T11:09:44+00:00",
    "status": "ok",
    "items": 0,
-   "seconds": 8.5,
+   "seconds": 9.0,
    "events": 0
   },
   {
    "id": "yuxus",
    "name": "Yuxus",
-   "at": "2026-12-03T10:09:34+00:00",
+   "at": "2026-12-03T11:09:44+00:00",
    "status": "ok",
    "items": 0,
-   "seconds": 2.6,
+   "seconds": 2.5,
    "events": 0
   },
   {
    "id": "nike",
    "name": "Nike",
-   "at": "2026-12-03T10:09:34+00:00",
+   "at": "2026-12-03T11:09:44+00:00",
    "status": "ok",
-   "items": 47,
-   "seconds": 4.7,
+   "items": 46,
+   "seconds": 4.6,
    "events": 0
   },
   {
    "id": "fiftyoutlet",
    "name": "Fifty Outlet",
-   "at": "2026-12-03T10:09:37+00:00",
+   "at": "2026-12-03T11:09:46+00:00",
    "status": "ok",
-   "items": 171,
-   "seconds": 11.1,
+   "items": 172,
+   "seconds": 10.5,
    "events": 2
   },
   {
    "id": "desigual",
    "name": "Desigual",
-   "at": "2026-12-03T10:09:37+00:00",
+   "at": "2026-12-03T11:09:46+00:00",
    "status": "ok",
    "items": 315,
-   "seconds": 17.2,
+   "seconds": 17.1,
    "events": 0
   },
   {
    "id": "cortefiel",
    "name": "Cortefiel",
-   "at": "2026-12-03T10:09:39+00:00",
+   "at": "2026-12-03T11:09:48+00:00",
    "status": "ok",
    "items": 34,
-   "seconds": 6.9,
+   "seconds": 6.7,
    "events": 0
   },
   {
    "id": "bimbaylola",
    "name": "Bimba y Lola",
-   "at": "2026-12-03T10:09:41+00:00",
+   "at": "2026-12-03T11:09:50+00:00",
    "status": "ok",
    "items": 143,
-   "seconds": 9.1,
+   "seconds": 12.5,
    "events": 0
   },
   {
    "id": "trucco",
    "name": "Trucco",
-   "at": "2026-12-03T10:09:43+00:00",
+   "at": "2026-12-03T11:09:53+00:00",
    "status": "ok",
    "items": 299,
-   "seconds": 4.5,
+   "seconds": 4.4,
    "events": 0
   },
   {
    "id": "noon",
    "name": "Noon",
-   "at": "2026-12-03T10:09:45+00:00",
+   "at": "2026-12-03T11:09:55+00:00",
    "status": "ok",
    "items": 9,
-   "seconds": 4.6,
+   "seconds": 6.5,
    "events": 0
   },
   {
    "id": "misako",
    "name": "Misako",
-   "at": "2026-12-03T10:09:46+00:00",
+   "at": "2026-12-03T11:09:57+00:00",
    "status": "ok",
    "items": 10,
-   "seconds": 2.9,
+   "seconds": 3.1,
    "events": 0
   },
   {
    "id": "liujo",
    "name": "Liu Jo",
-   "at": "2026-12-03T10:09:47+00:00",
+   "at": "2026-12-03T11:09:57+00:00",
    "status": "ok",
    "items": 223,
-   "seconds": 12.2,
+   "seconds": 21.3,
    "events": 0
   },
   {
    "id": "superdry",
    "name": "Superdry",
-   "at": "2026-12-03T10:09:48+00:00",
+   "at": "2026-12-03T11:09:57+00:00",
    "status": "ok",
    "items": 47,
-   "seconds": 2.9,
+   "seconds": 3.1,
    "events": 0
   }
  ],
- "events_this_run": 10,
+ "events_this_run": 7,
  "notifications_sent": 0,
  "notify_errors": [
   "No hay canal de avisos: crea el secret NTFY_TOPIC en GitHub (Settings → Secrets and variables → Actions → pestaña Secrets)."
@@ -245,6 +245,10 @@
   }
  ],
  "history": [
+  {
+   "at": "2026-12-03T11:10:18+00:00",
+   "by": "reloj"
+  },
   {
    "at": "2026-12-03T10:09:59+00:00",
    "by": "reloj"
@@ -336,10 +340,6 @@
   {
    "at": "2026-12-02T12:06:19+00:00",
    "by": "reloj"
-  },
-  {
-   "at": "2026-12-02T11:52:40+00:00",
-   "by": "schedule"
   }
  ]
 }
