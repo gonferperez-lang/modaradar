@@ -9,13 +9,13 @@
    "outlet_url": "https://www.zara.com/es/es/mujer-precios-especiales-l1314.html",
    "destacada": true,
    "short": "Zara",
-   "items": 90,
-   "ropa": 65,
+   "items": 133,
+   "ropa": 103,
    "avg": 43,
    "max": 56,
-   "big": 17,
-   "alert": 90,
-   "week": 10,
+   "big": 28,
+   "alert": 133,
+   "week": 9,
    "thr": 30
   },
   {
@@ -80,13 +80,13 @@
    "outlet_url": "https://fiftyoutlet.com/es/es/mujer",
    "short": "Fifty",
    "partial": true,
-   "items": 215,
-   "ropa": 173,
+   "items": 224,
+   "ropa": 180,
    "avg": 61,
    "max": 88,
-   "big": 177,
-   "alert": 205,
-   "week": 92,
+   "big": 186,
+   "alert": 214,
+   "week": 99,
    "thr": 40
   },
   {
@@ -228,7 +228,7 @@
    "max": 48,
    "big": 0,
    "alert": 1,
-   "week": 21,
+   "week": 19,
    "thr": 40
   },
   {
