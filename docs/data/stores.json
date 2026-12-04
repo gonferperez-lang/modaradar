@@ -9,12 +9,12 @@
    "outlet_url": "https://www.zara.com/es/es/mujer-precios-especiales-l1314.html",
    "destacada": true,
    "short": "Zara",
-   "items": 126,
-   "ropa": 101,
+   "items": 140,
+   "ropa": 106,
    "avg": 43,
-   "max": 54,
-   "big": 24,
-   "alert": 126,
+   "max": 56,
+   "big": 26,
+   "alert": 140,
    "week": 1,
    "thr": 30
   },
@@ -68,7 +68,7 @@
    "max": 60,
    "big": 321,
    "alert": 322,
-   "week": 318,
+   "week": 310,
    "thr": 40
   },
   {
@@ -86,7 +86,7 @@
    "max": 88,
    "big": 202,
    "alert": 232,
-   "week": 124,
+   "week": 114,
    "thr": 40
   },
   {
@@ -111,12 +111,12 @@
    "platform": "shopify",
    "note": "La mayor parte de su ropa de mujer está siempre rebajada (mucha entre un 40 y un 60 %), así que solo te avisa desde −60 %.",
    "outlet_url": "https://www.poloclub.com/collections/mujer-outlet",
-   "items": 382,
-   "ropa": 366,
+   "items": 381,
+   "ropa": 365,
    "avg": 45,
    "max": 75,
-   "big": 161,
-   "alert": 96,
+   "big": 160,
+   "alert": 95,
    "week": 42,
    "thr": 60
   },
@@ -180,7 +180,7 @@
    "max": 40,
    "big": 0,
    "alert": 22,
-   "week": 120,
+   "week": 119,
    "thr": 40
   },
   {
