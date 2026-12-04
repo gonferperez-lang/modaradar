@@ -1,23 +1,23 @@
 {
  "version": "1.0.0",
- "generated": "2026-12-04T17:53:15+00:00",
+ "generated": "2026-12-04T18:14:52+00:00",
  "stores": [
   {
    "id": "zara",
    "name": "Zara",
-   "at": "2026-12-04T17:52:51+00:00",
+   "at": "2026-12-04T18:14:33+00:00",
    "status": "ok",
-   "items": 103,
+   "items": 110,
    "sections": [
     "Special Prices"
    ],
-   "seconds": 2.2,
-   "events": 2
+   "seconds": 2.3,
+   "events": 6
   },
   {
    "id": "brownie",
    "name": "Brownie",
-   "at": "2026-12-04T17:52:51+00:00",
+   "at": "2026-12-04T18:14:33+00:00",
    "status": "ok",
    "items": 110,
    "seconds": 8.4,
@@ -26,10 +26,10 @@
   {
    "id": "zadig",
    "name": "Zadig&Voltaire",
-   "at": "2026-12-04T17:52:51+00:00",
+   "at": "2026-12-04T18:14:33+00:00",
    "status": "ok",
    "items": 0,
-   "seconds": 12.5,
+   "seconds": 12.3,
    "events": 0
   },
   {
@@ -38,8 +38,8 @@
    "at": "2026-12-04T17:52:51+00:00",
    "status": "ok",
    "items": 319,
-   "seconds": 12.3,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "companiafantastica",
@@ -47,8 +47,8 @@
    "at": "2026-12-04T17:52:51+00:00",
    "status": "ok",
    "items": 169,
-   "seconds": 12.4,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "laagam",
@@ -56,8 +56,8 @@
    "at": "2026-12-04T17:52:51+00:00",
    "status": "ok",
    "items": 211,
-   "seconds": 4.2,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "rouje",
@@ -65,8 +65,8 @@
    "at": "2026-12-04T17:52:53+00:00",
    "status": "ok",
    "items": 0,
-   "seconds": 6.4,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "pinko",
@@ -74,8 +74,8 @@
    "at": "2026-12-04T17:52:55+00:00",
    "status": "ok",
    "items": 0,
-   "seconds": 10.4,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "poloclub",
@@ -83,8 +83,8 @@
    "at": "2026-12-04T17:53:00+00:00",
    "status": "ok",
    "items": 580,
-   "seconds": 10.5,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "scuffers",
@@ -92,8 +92,8 @@
    "at": "2026-12-04T17:53:00+00:00",
    "status": "ok",
    "items": 0,
-   "seconds": 14.3,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "emestudios",
@@ -101,8 +101,8 @@
    "at": "2026-12-04T17:53:03+00:00",
    "status": "ok",
    "items": 3,
-   "seconds": 8.9,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "yuxus",
@@ -110,8 +110,8 @@
    "at": "2026-12-04T17:53:04+00:00",
    "status": "ok",
    "items": 4,
-   "seconds": 6.2,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "nike",
@@ -119,44 +119,44 @@
    "at": "2026-12-04T17:53:04+00:00",
    "status": "ok",
    "items": 46,
-   "seconds": 5.4,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "fiftyoutlet",
    "name": "Fifty Outlet",
-   "at": "2026-12-04T17:14:38+00:00",
+   "at": "2026-12-04T18:14:33+00:00",
    "status": "ok",
-   "items": 197,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "items": 196,
+   "seconds": 10.9,
+   "events": 0
   },
   {
    "id": "desigual",
    "name": "Desigual",
-   "at": "2026-12-04T17:14:41+00:00",
+   "at": "2026-12-04T18:14:33+00:00",
    "status": "ok",
-   "items": 312,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "items": 313,
+   "seconds": 17.5,
+   "events": 0
   },
   {
    "id": "cortefiel",
    "name": "Cortefiel",
-   "at": "2026-12-04T17:14:42+00:00",
+   "at": "2026-12-04T18:14:33+00:00",
    "status": "ok",
    "items": 34,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "seconds": 6.7,
+   "events": 0
   },
   {
    "id": "bimbaylola",
    "name": "Bimba y Lola",
-   "at": "2026-12-04T17:14:42+00:00",
+   "at": "2026-12-04T18:14:35+00:00",
    "status": "ok",
    "items": 143,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "seconds": 6.5,
+   "events": 0
   },
   {
    "id": "trucco",
@@ -164,8 +164,8 @@
    "at": "2026-12-04T17:53:06+00:00",
    "status": "ok",
    "items": 299,
-   "seconds": 4.3,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "noon",
@@ -173,38 +173,38 @@
    "at": "2026-12-04T17:53:09+00:00",
    "status": "ok",
    "items": 9,
-   "seconds": 6.4,
-   "events": 0
+   "events": 0,
+   "message": "Se consulta cada 30 min para no saturarla"
   },
   {
    "id": "misako",
    "name": "Misako",
-   "at": "2026-12-04T17:14:49+00:00",
+   "at": "2026-12-04T18:14:40+00:00",
    "status": "ok",
    "items": 9,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "seconds": 3.1,
+   "events": 0
   },
   {
    "id": "liujo",
    "name": "Liu Jo",
-   "at": "2026-12-04T17:14:49+00:00",
+   "at": "2026-12-04T18:14:41+00:00",
    "status": "ok",
    "items": 222,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "seconds": 10.9,
+   "events": 0
   },
   {
    "id": "superdry",
    "name": "Superdry",
-   "at": "2026-12-04T17:14:49+00:00",
+   "at": "2026-12-04T18:14:42+00:00",
    "status": "ok",
    "items": 47,
-   "events": 0,
-   "message": "Se consulta cada 60 min para no saturarla"
+   "seconds": 2.9,
+   "events": 0
   }
  ],
- "events_this_run": 2,
+ "events_this_run": 6,
  "notifications_sent": 0,
  "notify_errors": [
   "No hay canal de avisos: crea el secret NTFY_TOPIC en GitHub (Settings → Secrets and variables → Actions → pestaña Secrets)."
@@ -245,6 +245,10 @@
   }
  ],
  "history": [
+  {
+   "at": "2026-12-04T18:14:52+00:00",
+   "by": "reloj"
+  },
   {
    "at": "2026-12-04T17:53:15+00:00",
    "by": "schedule"
@@ -335,10 +339,6 @@
   },
   {
    "at": "2026-12-03T21:12:04+00:00",
-   "by": "reloj"
-  },
-  {
-   "at": "2026-12-03T20:11:53+00:00",
    "by": "reloj"
   }
  ]
