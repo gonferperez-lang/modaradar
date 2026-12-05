@@ -9,12 +9,12 @@
    "outlet_url": "https://www.zara.com/es/es/mujer-precios-especiales-l1314.html",
    "destacada": true,
    "short": "Zara",
-   "items": 140,
-   "ropa": 111,
+   "items": 175,
+   "ropa": 137,
    "avg": 44,
    "max": 56,
-   "big": 34,
-   "alert": 140,
+   "big": 45,
+   "alert": 175,
    "week": 1,
    "thr": 30
   },
@@ -228,7 +228,7 @@
    "max": 48,
    "big": 0,
    "alert": 1,
-   "week": 16,
+   "week": 13,
    "thr": 40
   },
   {
