@@ -16,7 +16,7 @@
    "max": 40,
    "big": 0,
    "alert": 146,
-   "week": 146,
+   "week": 1,
    "thr": 30
   },
   {
@@ -28,13 +28,13 @@
    "outlet_url": "https://www.zara.com/es/es/mujer-precios-especiales-l1314.html",
    "destacada": true,
    "short": "Zara",
-   "items": 127,
-   "ropa": 93,
+   "items": 130,
+   "ropa": 98,
    "avg": 43,
    "max": 56,
-   "big": 25,
-   "alert": 127,
-   "week": 7,
+   "big": 27,
+   "alert": 130,
+   "week": 9,
    "thr": 30
   },
   {
@@ -46,12 +46,12 @@
    "outlet_url": "https://www.browniespain.com/es-es/collections/see-all-sales",
    "destacada": true,
    "short": "Brownie",
-   "items": 134,
-   "ropa": 110,
+   "items": 133,
+   "ropa": 109,
    "avg": 35,
    "max": 60,
    "big": 10,
-   "alert": 90,
+   "alert": 89,
    "week": 1,
    "thr": 30
   },
@@ -68,7 +68,7 @@
    "max": 60,
    "big": 275,
    "alert": 276,
-   "week": 198,
+   "week": 186,
    "thr": 40
   },
   {
@@ -80,13 +80,13 @@
    "outlet_url": "https://fiftyoutlet.com/es/es/mujer",
    "short": "Fifty",
    "partial": true,
-   "items": 262,
-   "ropa": 211,
+   "items": 265,
+   "ropa": 214,
    "avg": 63,
    "max": 96,
-   "big": 205,
-   "alert": 248,
-   "week": 140,
+   "big": 207,
+   "alert": 251,
+   "week": 139,
    "thr": 40
   },
   {
@@ -142,7 +142,7 @@
    "platform": "shopify",
    "note": "La mayor parte de su ropa de mujer está siempre rebajada (mucha entre un 40 y un 60 %), así que solo te avisa desde −60 %.",
    "outlet_url": "https://www.poloclub.com/collections/mujer-outlet",
-   "items": 323,
+   "items": 322,
    "ropa": 304,
    "avg": 42,
    "max": 75,
@@ -211,7 +211,7 @@
    "max": 50,
    "big": 2,
    "alert": 3,
-   "week": 11,
+   "week": 9,
    "thr": 40
   },
   {
@@ -243,7 +243,7 @@
    "max": 48,
    "big": 0,
    "alert": 1,
-   "week": 16,
+   "week": 14,
    "thr": 40
   },
   {
@@ -299,13 +299,13 @@
    "url": "https://www.yuxus.com",
    "platform": "shopify",
    "outlet_url": "https://www.yuxus.com/collections/archive-sale",
-   "items": 4,
-   "ropa": 4,
+   "items": 6,
+   "ropa": 6,
    "avg": 26,
    "max": 29,
    "big": 0,
    "alert": 0,
-   "week": 0,
+   "week": 2,
    "thr": 40
   },
   {
